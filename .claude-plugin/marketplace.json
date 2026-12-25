@@ -1,0 +1,14 @@
+{
+  "name": "pathwise",
+  "description": "Pathwise skills for students preparing internship and new grad applications.",
+  "owner": {
+    "name": "Pathwise"
+  },
+  "plugins": [
+    {
+      "name": "pathwise-career",
+      "source": "./plugin",
+      "description": "Resume reviews, behavioral stories, online assessment drills, mock interviews and interview plans, in English or Vietnamese."
+    }
+  ]
+}
